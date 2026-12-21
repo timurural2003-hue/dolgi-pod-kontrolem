@@ -1,29 +1,58 @@
-# Welcome to your Lovable project
+# Долг под контролем
 
-This project was built with [Lovable](https://lovable.dev).
+Демонстрационный сервис для учёта обращений людей, которым нужна консультация по вопросам банкротства физических лиц в России.
 
-## Build with Lovable
+> **Важно:** это DEMO, а не готовый к приёму реальных заявок сервис. В форме разрешены только тестовые контакты. Реальная отправка обращений, передача данных партнёру, авторизация CRM и постоянное хранение данных не настроены. Юридические тексты являются заглушками и требуют проверки юристом до запуска.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+## Возможности DEMO
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- Лендинг с описанием сервиса, FAQ и формой тестового обращения.
+- Отдельные демонстрационные отметки согласий на обработку и передачу данных.
+- CRM с поиском, фильтрами, карточками, статусами, заметками и историей.
+- Экспорт только тестовых записей в CSV.
+- Тестовые записи хранятся в памяти вкладки и сбрасываются после обновления.
 
-## Development
+## Стек
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+- React 19, TypeScript
+- TanStack Start / Router
+- Vite
+- Tailwind CSS
+- Zod, Vitest
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+## Локальный запуск
+
+Требуется Node.js (актуальная LTS-версия).
+
+```bash
+npm install
 npm run dev
 ```
 
-## Built with
+Проверки:
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+```bash
+npm run lint
+npm test
+npm run build
+```
+
+## Структура
+
+- `src/routes/index.tsx` — лендинг
+- `src/routes/admin.tsx` — демонстрационная CRM
+- `src/routes/documents.tsx` — проекты юридических текстов
+- `src/components/inquiry-form.tsx` — форма тестового обращения
+- `src/components/demo-store.tsx` — временное хранилище демонстрационных записей
+- `src/lib/leads.ts` — схема, статусы, фильтрация и экспорт
+
+## Перед реальным запуском
+
+1. Определить оператора персональных данных и получателя данных, согласовать договорную модель с партнёром.
+2. Подготовить и юридически проверить политику, согласия, цели и сроки обработки, порядок отзыва согласия.
+3. Проверить требования 152-ФЗ, локализацию баз данных, меры защиты, доступы и журналирование.
+4. Реализовать серверную базу данных, авторизацию CRM, разграничение ролей и безопасную передачу заявок.
+5. Настроить резервное копирование, мониторинг, обработку ошибок и проверку безопасности.
+6. Провести тестирование и только после этого включать приём реальных обращений.
+
+Пока эти пункты не выполнены, не используйте проект для сбора персональных данных.
