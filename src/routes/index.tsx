@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from '@tanstack/react-router';
-import { ArrowRight, ArrowUpRight, Check, CircleHelp, ClipboardList, MessageCircle, ShieldCheck, SlidersHorizontal, Sparkles, ChevronDown } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CircleHelp, ClipboardList, MessageCircle, ShieldCheck, SlidersHorizontal, ChevronDown } from 'lucide-react';
 import { Brand, DemoBanner } from '@/components/shared';
 import { InquiryForm } from '@/components/inquiry-form';
 export const Route = createFileRoute('/')({ head: () => ({ meta: [{ title: 'Свобода — разберитесь в ситуации с долгами · DEMO' }, { name: 'description', content: 'Демонстрационный сервис обращений для обсуждения ситуации с долгами. Не юридическая фирма. Только тестовые данные.' }, { property: 'og:title', content: 'Свобода · DEMO' }, { property: 'og:description', content: 'Начните с ясности. Разбор ситуации с долгами без обещаний и давления.' }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' }] }), component: Landing });
