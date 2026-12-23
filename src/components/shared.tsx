@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { ArrowUpRight, ShieldCheck } from 'lucide-react';
 import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from '@/components/ui/select';
-export function Brand() { return <Link to="/" className="brand" aria-label="Долг под контролем — главная"><span className="brand-symbol"><ShieldCheck size={23} strokeWidth={1.7}/></span><span>Долг <span className="brand-light">под контролем</span></span></Link>; }
+export function Brand() { return <Link to="/" className="brand" aria-label="Свобода — главная"><span className="brand-symbol"><ShieldCheck size={23} strokeWidth={1.7}/></span><span>Свобода</span></Link>; }
 export function DemoBanner() { return <div className="demo-banner"><span className="demo-tag">DEMO</span><span>Только тестовые данные. Реальные обращения и передача партнёру отключены.</span><Link to="/documents" className="banner-link">Подробнее <ArrowUpRight size={13}/></Link></div>; }
 export function Choice({ label, value, options, onChange, id }: { label: string; value: string; options: readonly string[]; onChange: (v: string) => void; id?: string }) { return <Select value={value} onValueChange={onChange}><SelectTrigger id={id} aria-label={label} className="choice"><SelectValue placeholder={label}/></SelectTrigger><SelectContent>{options.map(v => <SelectItem key={v} value={v}>{v}</SelectItem>)}</SelectContent></Select>; }
 export function TestBadge() { return <span className="test-badge">ТЕСТОВЫЕ ДАННЫЕ</span>; }
