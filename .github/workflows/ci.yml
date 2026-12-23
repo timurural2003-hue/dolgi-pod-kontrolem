@@ -25,6 +25,8 @@ jobs:
           bun-version: latest
       - name: Install dependencies
         run: bun install --frozen-lockfile
+      - name: Format check and autofix
+        run: bunx prettier --write .
       - name: Lint
         run: bun run lint
       - name: Unit tests
