@@ -191,3 +191,44 @@ body{font-family:"Helvetica Neue",Arial,sans-serif}
 .metric,.funnel-card,.leads-panel{border-radius:3px;background:#f9f7f1}
 @media(max-width:850px){.hero{gap:28px}.hero h1{font-size:48px}.clarity-art{height:360px}.paper-stack{transform:translate(-50%,-50%) scale(.88) rotate(-3deg)}.step-a{left:10px;top:80px}.step-b{right:8px;bottom:76px}}
 @media(max-width:600px){.hero h1{font-size:47px;line-height:1.06}.clarity-art{height:325px;border-radius:2px}.editorial-art-kicker{top:18px;left:19px}.paper-stack{transform:translate(-50%,-50%) scale(.76) rotate(-3deg)}.step-a{left:8px;top:63px}.step-b{right:7px;bottom:64px}.editorial-step{padding:8px 9px;gap:7px}.editorial-step strong{font-size:8px}.editorial-step small{font-size:7px}.editorial-art-footer{left:17px;right:17px;bottom:16px;font-size:6px}}
+
+/* Minimalist redesign — visual layer only; page copy and behavior are unchanged. */
+:root{--background:#fafaf8;--foreground:#202820;--card:#fff;--primary:#365b45;--primary-foreground:#fff;--secondary:#f0f3ee;--muted:#f4f5f2;--muted-foreground:#697168;--accent:#edf1eb;--border:#e4e8e2;--art:#f0f3ee;--ink-soft:#929a91;--shadow:none}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:1080px}
+.demo-banner{background:#f1f4ef;color:#526455;font-size:10px}
+.site-header{min-height:78px}
+.brand-symbol{border-radius:50%;background:transparent;border-color:#cbd6cc}
+.btn{border-radius:3px}.btn.primary{background:#365b45}.btn.outline{border-color:#dfe5dd}
+.hero{padding-top:72px;padding-bottom:76px;gap:68px}
+.hero h1,.inquiry-copy h2,.section h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-1.7px}
+.hero h1{font-size:clamp(48px,5.1vw,64px);line-height:1.06}
+.hero h1 span,.inquiry-copy h2 span{color:#365b45;font-style:italic}
+.hero-description{max-width:450px;font-size:15px}
+.eyebrow{letter-spacing:1.25px}
+.clarity-art{height:365px;border-radius:2px;background:#f0f3ee;overflow:hidden}
+.paper-stack{width:255px;height:265px;transform:translate(-50%,-50%)}
+.paper-back{transform:translate(0,0);background:#fff;box-shadow:none}
+.paper-middle{display:none}
+.paper-front{padding:25px;border:1px solid #e6e9e3;box-shadow:none}
+.paper-front strong{font:400 29px/1.15 Georgia,serif;letter-spacing:-.7px}
+.paper-stamp{transform:none}
+.editorial-step{background:transparent;border:0;border-bottom:1px solid #d6ddd4;padding:8px 0;box-shadow:none}
+.step-a{left:17px;top:65px;transform:none}.step-b{right:17px;bottom:55px;transform:none}
+.editorial-art-footer{font-size:7px;letter-spacing:1px}
+.trust-strip{border-color:#e4e8e2}
+.situation-card,.inquiry-form,.metric,.funnel-card,.leads-panel{border-radius:3px;box-shadow:none}
+.situation-card{background:transparent;padding:24px}
+.situation-card h3,.steps-grid h3{font-family:Georgia,serif;font-size:18px;font-weight:400}
+.steps-section,.inquiry-section{background:#f0f3ee}
+.step-number{border-radius:50%;background:transparent;border-color:#cbd6cc;font-family:Georgia,serif}
+.important-note{border-radius:2px;background:#fafbf9}
+.faq-list summary{font-family:Georgia,serif;font-size:16px;font-weight:400}
+.faq-list details{border-color:#e4e8e2}
+.inquiry-form{border-radius:3px;background:#fff;box-shadow:none}
+.inquiry-form input,.inquiry-form textarea,.choice{border-radius:3px;background:#fff}
+.site-footer{border-top:1px solid #e4e8e2}
+.crm-shell{background:#f5f6f3}.crm-sidebar,.crm-topbar{background:#fff}
+.metric,.funnel-card,.leads-panel{border-radius:3px;background:#fff}
+@media(max-width:850px){.hero{gap:30px;padding:58px 0}.hero h1{font-size:48px}.clarity-art{height:340px}.paper-stack{transform:translate(-50%,-50%) scale(.9)}.step-a{left:10px;top:48px}.step-b{right:10px;bottom:48px}}
+@media(max-width:600px){.hero h1{font-size:47px;line-height:1.08}.clarity-art{height:300px;border-radius:2px}.editorial-art-kicker{top:16px;left:17px}.paper-stack{transform:translate(-50%,-50%) scale(.78)}.step-a{left:10px;top:42px}.step-b{right:10px;bottom:42px}.editorial-step{padding:7px 0;gap:6px}.editorial-step strong{font-size:8px}.editorial-step small{font-size:7px}.editorial-art-footer{left:13px;right:13px;bottom:14px;font-size:6px}}
