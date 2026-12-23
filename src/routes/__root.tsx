@@ -86,7 +86,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Свобода · DEMO" },
       { name: "description", content: "Сервис, который помогает разобраться в ситуации с долгами. Демонстрационная версия." },
-      { name: "author", content: "Lovable" },
+      { name: "author", content: "Свобода" },
       { property: "og:title", content: "Свобода · DEMO" },
       { property: "og:description", content: "Демонстрационный сервис обращений по ситуации с долгами. Не юридическая фирма." },
       { property: "og:type", content: "website" },
