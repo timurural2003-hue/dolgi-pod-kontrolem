@@ -9,7 +9,7 @@ import { statuses, filterLeads, maskPhone, dateLabel, exportCsv } from '@/lib/le
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 export const Route = createFileRoute('/admin')({
  validateSearch: z.object({ q: z.string().optional(), status: z.string().optional(), from: z.string().optional(), to: z.string().optional(), lead: z.string().optional() }),
- head: () => ({ meta: [{ title: 'Демо CRM — Долг под контролем' }, { name: 'description', content: 'Демонстрационная CRM с вымышленными обращениями. Реальные передачи отключены.' }, { property: 'og:title', content: 'Демо CRM — Долг под контролем' }, { property: 'og:description', content: 'Учёт только тестовых обращений.' }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary' }, { name: 'robots', content: 'noindex, nofollow' }] }),
+ head: () => ({ meta: [{ title: 'Демо CRM — Свобода' }, { name: 'description', content: 'Демонстрационная CRM с вымышленными обращениями. Реальные передачи отключены.' }, { property: 'og:title', content: 'Демо CRM — Свобода' }, { property: 'og:description', content: 'Учёт только тестовых обращений.' }, { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary' }, { name: 'robots', content: 'noindex, nofollow' }] }),
  component: Admin,
 });
 function Admin() {
